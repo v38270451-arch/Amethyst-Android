@@ -1,0 +1,11 @@
+=============== Zalith Launcher ===============
+- Version Name : 1.4.1.0
+- Version Code : 141000
+- Build Type : release
+
+[19:49:47] (INFO) <Renderers> Renderer loaded: GL4ES (opengles2 - 8b52d82d-8f6d-4d3a-a767-dc93f8b72fc7)
+[19:49:47] (INFO) <Renderers> Renderer loaded: Vulkan Zink (vulkan_zink - 0fa435e2-46df-45c9-906c-b29606aaef00)
+[19:49:47] (INFO) <Renderers> Renderer loaded: VirGLRenderer (gallium_virgl - a3ccc1fe-de3f-4a81-8c45-2485181b63b3)
+[19:49:47] (INFO) <Renderers> Renderer loaded: Freedreno (Adreno) (gallium_freedreno - 1ad7249f-5784-4f00-bc72-174b3578ee46)
+[19:49:47] (INFO) <Renderers> Renderer loaded: Panfrost (Mali) (gallium_panfrost - 9b2808c4-11af-4c72-a9c6-94c940396475)
+[19:49:47] (INFO) <AccountsManager> Reloaded 1 accounts

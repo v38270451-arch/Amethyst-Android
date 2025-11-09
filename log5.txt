@@ -1,0 +1,23 @@
+=============== Zalith Launcher ===============
+- Version Name : 1.4.1.0
+- Version Code : 141000
+- Build Type : release
+
+[19:40:16] (INFO) <Renderers> Renderer loaded: GL4ES (opengles2 - 8b52d82d-8f6d-4d3a-a767-dc93f8b72fc7)
+[19:40:16] (INFO) <Renderers> Renderer loaded: Vulkan Zink (vulkan_zink - 0fa435e2-46df-45c9-906c-b29606aaef00)
+[19:40:16] (INFO) <Renderers> Renderer loaded: VirGLRenderer (gallium_virgl - a3ccc1fe-de3f-4a81-8c45-2485181b63b3)
+[19:40:16] (INFO) <Renderers> Renderer loaded: Freedreno (Adreno) (gallium_freedreno - 1ad7249f-5784-4f00-bc72-174b3578ee46)
+[19:40:16] (INFO) <Renderers> Renderer loaded: Panfrost (Mali) (gallium_panfrost - 9b2808c4-11af-4c72-a9c6-94c940396475)
+[19:40:16] (INFO) <AccountsManager> Reloaded 1 accounts
+[19:41:20] (INFO) <UnpackPrep> other_login: Pack is up-to-date with the launcher, continuing...
+[19:41:20] (INFO) <UnpackPrep> caciocavallo: Pack is up-to-date with the launcher, continuing...
+[19:41:20] (INFO) <UnpackPrep> caciocavallo17: Pack is up-to-date with the launcher, continuing...
+[19:41:20] (INFO) <UnpackPrep> components: Pack is up-to-date with the launcher, continuing...
+[19:41:20] (INFO) <UnpackPrep> lwjgl3: Pack is up-to-date with the launcher, continuing...
+[19:41:20] (INFO) <AccountsManager> Reloaded 1 accounts
+[19:41:20] (INFO) <VersionsManager> LauncherActivity:onResume initiated the refresh version task
+[19:41:20] (INFO) <VersionsManager> Identified and added version: 1.21.8, Path: (/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/versions/1.21.8), Info: 1.21.8
+[19:41:26] (DEBUG) <ProgressService> Started!
+[19:41:26] (INFO) <ProgressLayout> onProgressStarted
+[19:41:33] (INFO) <MinecraftDownloader> Got hash: 6f0e2e800a38388d5c22774db69bd58f57004ed6 for /jna-5.15.0.aar
+[19:41:33] (DEBUG) <ProgressService> Started!

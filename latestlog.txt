@@ -1,0 +1,454 @@
+--------- Start launching the game
+Info: Launcher version: 1.4.1.0 (141000)
+Info: Architecture: arm64
+Info: Device model: TECNO TECNO BG6
+Info: API version: 33
+Info: Renderer: GL4ES
+Info: Selected Minecraft version: 1.21.8
+Info: Minecraft Info: 1.21.8
+Info: Game Path: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/versions/1.21.8 (Isolation: true)
+Info: Custom Java arguments: NONE
+Info: Java Runtime: Internal-21
+Info: Account: pupok (Local)
+---------
+
+Added custom env: ZALITH_VERSION_CODE=141000
+Added custom env: TMPDIR=/data/user/0/com.movtery.zalithlauncher/cache
+Added custom env: AWTSTUB_WIDTH=1612
+Added custom env: FORCE_VSYNC=false
+Added custom env: POJAV_NATIVEDIR=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+Added custom env: DRIVER_PATH=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+Added custom env: LIBGL_MIPMAP=3
+Added custom env: HOME=/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files
+Added custom env: PATH=/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/bin:/product/bin:/apex/com.android.runtime/bin:/apex/com.android.art/bin:/system_ext/bin:/system/bin:/system/xbin:/odm/bin:/vendor/bin:/vendor/xbin
+Added custom env: LIBGL_NOINTOVLHACK=1
+Added custom env: LIBGL_NORMALIZE=1
+Added custom env: LD_LIBRARY_PATH=/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/jli:/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib:/system/lib64:/vendor/lib64:/vendor/lib64/hw:/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+Added custom env: LIBGL_NOERROR=1
+Added custom env: POJAV_RENDERER=opengles2
+Added custom env: LIBGL_ES=2
+Added custom env: JAVA_HOME=/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21
+Added custom env: AWTSTUB_HEIGHT=720
+--------- beginning of main
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjli.so success
+I/jrelog  (31584): dlopen libjvm.so failed: dlopen failed: library "libjvm.so" not found
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/server/libjvm.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libverify.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libnet.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libnio.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libawt.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libawt_headless.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libfreetype.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libfontmanager.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libsctp.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libnet.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libextnet.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libfreetype.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libverify.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libsyslookup.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjli.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjdwp.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libzip.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libawt.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjaas.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libmanagement_agent.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjimage.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/liblcms.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libnio.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libawt_headless.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libmanagement_ext.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/librmi.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjawt.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libmlib_image.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libmanagement.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjavajpeg.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libj2pkcs11.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libfontmanager.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libprefs.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libdt_socket.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libinstrument.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libj2gss.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjsig.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libjava.so success
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/server/libjvm.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/server/libjsig.so success
+
+I/jrelog  (31584): dlopen /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/libawt_xawt.so success
+
+I/jrelog  (31584): dlopen /data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64/libopenal.so success
+
+Initialising gl4es
+v1.1.5 built on Jul 14 2024 19:34:14
+Using GLES 2.0 backend
+loaded: libGLESv2.so
+loaded: libEGL.so
+Using GLES 2.0 backend
+Hardware Full NPOT detected and used
+Extension GL_EXT_blend_minmax  detected and used
+FBO are in core, and so used
+PointSprite are in core, and so used
+CubeMap are in core, and so used
+BlendColor is in core, and so used
+Blend Subtract is in core, and so used
+Blend Function and Equation Separation is in core, and so used
+Texture Mirrored Repeat is in core, and so used
+Extension GL_OES_mapbuffer  detected
+Extension GL_OES_element_index_uint  detected and used
+Extension GL_OES_packed_depth_stencil  detected and used
+Extension GL_OES_depth24  detected and used
+Extension GL_OES_rgb8_rgba8  detected and used
+Extension GL_EXT_texture_format_BGRA8888  detected and used
+Extension GL_OES_depth_texture  detected and used
+Extension GL_OES_texture_stencil8  detected and used
+Extension GL_EXT_texture_rg  detected and used
+Extension GL_EXT_color_buffer_float  detected and used
+Extension GL_EXT_color_buffer_half_float  detected and used
+high precision float in fragment shader available and used
+Max vertex attrib: 32
+Extension GL_OES_standard_derivatives  detected and used
+Extension GL_ARM_shader_framebuffer_fetch detected and used
+Extension GL_OES_get_program_binary  detected and used
+Number of supported Program Binary Format: 1
+Max texture size: 16383
+Max Varying Vector: 31
+Texture Units: 16/16 (hardware: 64), Max lights: 8, Max planes: 6
+Extension GL_EXT_texture_filter_anisotropic  detected and used
+Max Anisotropic filtering: 16
+Hardware vendor is ARM
+GLSL 300 es supported
+GLSL 310 es supported and used
+GLSL 320 es supported
+Max Color Attachments: 8 / Draw buffers: 8
+sRGB surface supported
+EGLImage to Texture2D supported
+EGLImage to RenderBuffer supported
+ignore MipMap
+glGetError() always return GL_NOERROR
+Targeting OpenGL 2.1
+No hack in shader converter to define overloaded function with int
+Not trying to batch small subsequent glDrawXXXX
+try to use VBO
+glXMakeCurrent FBO workaround enabled
+FBO workaround for using binded texture enabled
+Force texture for Attachment color0 on FBO
+Hack to trigger a SwapBuffers when a Full Framebuffer Blit on default FBO is done
+Force normals to be normalized on FPE shaders
+glX Will try to recycle EGL Surface
+Current folder is:/
+I/jrelog  (31584): dlopen libgl4es_114.so success
+
+JVMArg: -Djava.home=/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21
+JVMArg: -Djava.io.tmpdir=/data/user/0/com.movtery.zalithlauncher/cache
+JVMArg: -Djna.boot.library.path=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+JVMArg: -Duser.home=/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files
+JVMArg: -Duser.language=ru
+JVMArg: -Dos.name=Linux
+JVMArg: -Dos.version=Android-13
+JVMArg: -Dpojav.path.minecraft=/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft
+JVMArg: -Dpojav.path.private.account=/data/user/0/com.movtery.zalithlauncher/files/accounts
+JVMArg: -Duser.timezone=Europe/Moscow
+JVMArg: -Dorg.lwjgl.vulkan.libname=libvulkan.so
+JVMArg: -Dglfwstub.windowWidth=1612
+JVMArg: -Dglfwstub.windowHeight=720
+JVMArg: -Dglfwstub.initEgl=false
+JVMArg: -Dext.net.resolvPath=/data/user/0/com.movtery.zalithlauncher/resolv.conf
+JVMArg: -Dlog4j2.formatMsgNoLookups=true
+JVMArg: -Dnet.minecraft.clientmodname=ZalithLauncher
+JVMArg: -Dfml.earlyprogresswindow=false
+JVMArg: -Dloader.disable_forked_guis=true
+JVMArg: -Djdk.lang.Process.launchMechanism=FORK
+JVMArg: -Dsodium.checks.issue2561=false
+JVMArg: -javaagent:/data/user/0/com.movtery.zalithlauncher/components/MioLibPatcher.jar
+JVMArg: -Xms1144M
+JVMArg: -Xmx1144M
+JVMArg: -Dorg.lwjgl.opengl.libname=libgl4es_114.so
+JVMArg: -Dorg.lwjgl.freetype.libname=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64/libfreetype.so
+JVMArg: -XX:ActiveProcessorCount=8
+JVMArg: -Djava.awt.headless=false
+JVMArg: -Dcacio.managed.screensize=1289x576
+JVMArg: -Dcacio.font.fontmanager=sun.awt.X11FontManager
+JVMArg: -Dcacio.font.fontscaler=sun.font.FreetypeFontScaler
+JVMArg: -Dswing.defaultlaf=javax.swing.plaf.nimbus.NimbusLookAndFeel
+JVMArg: -Dawt.toolkit=com.github.caciocavallosilano.cacio.ctc.CTCToolkit
+JVMArg: -Djava.awt.graphicsenv=com.github.caciocavallosilano.cacio.ctc.CTCGraphicsEnvironment
+JVMArg: -javaagent:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-agent.jar
+JVMArg: --add-exports=java.desktop/java.awt=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/java.awt.peer=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/sun.awt.image=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/sun.java2d=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/java.awt.dnd.peer=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/sun.awt=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/sun.awt.event=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/sun.awt.datatransfer=ALL-UNNAMED
+JVMArg: --add-exports=java.desktop/sun.font=ALL-UNNAMED
+JVMArg: --add-exports=java.base/sun.security.action=ALL-UNNAMED
+JVMArg: --add-opens=java.base/java.util=ALL-UNNAMED
+JVMArg: --add-opens=java.desktop/java.awt=ALL-UNNAMED
+JVMArg: --add-opens=java.desktop/sun.font=ALL-UNNAMED
+JVMArg: --add-opens=java.desktop/sun.java2d=ALL-UNNAMED
+JVMArg: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+JVMArg: --add-opens=java.base/java.net=ALL-UNNAMED
+JVMArg: -Xbootclasspath/a:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-agent.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-shared-1.19.1-SNAPSHOT.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-tta-1.19.1-SNAPSHOT.jar
+JVMArg: -Dlog4j.configurationFile=/data/user/0/com.movtery.zalithlauncher/components/log4j-rce-patch-1.12.xml
+JVMArg: -Djava.library.path=/data/user/0/com.movtery.zalithlauncher/cache/natives/1.21.8:/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+JVMArg: -Djna.boot.library.path=/data/user/0/com.movtery.zalithlauncher/cache/natives/1.21.8
+JVMArg: -Djava.library.path=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+JVMArg: -Djna.tmpdir=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+JVMArg: -Dorg.lwjgl.system.SharedLibraryExtractPath=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+JVMArg: -Dio.netty.native.workdir=/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+JVMArg: -Dminecraft.launcher.brand=${launcher_name}
+JVMArg: -Dminecraft.launcher.version=${launcher_version}
+JVMArg: -cp
+JVMArg: ${classpath}
+JVMArg: -cp
+JVMArg: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/lwjgl3/lwjgl-glfw-classes.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/fasterxml/jackson/core/jackson-databind/2.13.4.2/jackson-databind-2.13.4.2.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/github/oshi/oshi-core/6.6.5/oshi-core-6.6.5.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/github/stephenc/jcip/jcip-annotations/1.0-1/jcip-annotations-1.0-1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/google/guava/guava/33.3.1-jre/guava-33.3.1-jre.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/ibm/icu/icu4j/76.1/icu4j-76.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/microsoft/azure/msal4j/1.17.2/msal4j-1.17.2.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/authlib/6.0.58/authlib-6.0.58.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/jtracy/1.0.29/jtracy-1.0.29.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/jtracy/1.0.29/jtracy-1.0.29-natives-linux.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/jtracy/1.0.29/jtracy-1.0.29-natives-windows.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/logging/1.5.10/logging-1.5.10.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/nimbusds/content-type/2.3/content-type-2.3.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/nimbusds/lang-tag/1.7/lang-tag-1.7.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/nimbusds/nimbus-jose-jwt/9.40/nimbus-jose-jwt-9.40.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/com/nimbusds/oauth2-oidc-sdk/11.18/oauth2-oidc-sdk-11.18.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/commons-io/commons-io/2.17.0/commons-io-2.17.0.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/commons-logging/commons-logging/1.3.4/commons-logging-1.3.4.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-buffer/4.1.118.Final/netty-buffer-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-codec/4.1.118.Final/netty-codec-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-common/4.1.118.Final/netty-common-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-handler/4.1.118.Final/netty-handler-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-resolver/4.1.118.Final/netty-resolver-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-transport-classes-epoll/4.1.118.Final/netty-transport-classes-epoll-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-transport-native-epoll/4.1.118.Final/netty-transport-native-epoll-4.1.118.Final-linux-aarch_64.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-transport-native-epoll/4.1.118.Final/netty-transport-native-epoll-4.1.118.Final-linux-x86_64.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-transport-native-unix-common/4.1.118.Final/netty-transport-native-unix-common-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/io/netty/netty-transport/4.1.118.Final/netty-transport-4.1.118.Final.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/it/unimi/dsi/fastutil/8.5.15/fastutil-8.5.15.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/net/java/dev/jna/jna-platform/5.15.0/jna-platform-5.15.0.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/net/java/dev/jna/jna/5.15.0/jna-5.15.0.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/logging/log4j/log4j-api/2.24.1/log4j-api-2.24.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/logging/log4j/log4j-core/2.24.1/log4j-core-2.24.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.24.1/log4j-slf4j2-impl-2.24.1.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/joml/joml/1.10.8/joml-1.10.8.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/ow2/asm/asm/9.6/asm-9.6.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/versions/1.21.8/1.21.8.jar
+JVMArg: --add-exports
+JVMArg: net.minecraft.client.main/net.minecraft.client.main=ALL-UNNAMED
+JVMArg: net.minecraft.client.main.Main
+JVMArg: --username
+JVMArg: pupok
+JVMArg: --version
+JVMArg: 1.21.8
+JVMArg: --gameDir
+JVMArg: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/versions/1.21.8
+JVMArg: --assetsDir
+JVMArg: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/assets
+JVMArg: --assetIndex
+JVMArg: 26
+JVMArg: --uuid
+JVMArg: 00000000000000000000000000000000
+JVMArg: --accessToken
+JVMArg: --clientId
+JVMArg: ${clientid}
+JVMArg: --xuid
+JVMArg: 
+JVMArg: --userType
+JVMArg: msa
+JVMArg: --versionType
+JVMArg: ZalithLauncher1.4.1.0
+I/jrelog  (31584): Done processing args
+
+I/jrelog  (31584): Found JLI lib
+I/jrelog  (31584): Calling JLI_Launch
+
+WARNING: Unknown module: net.minecraft.client.main specified to --add-exports
+[MioPatcher]: MioPatcher is running!
+2025-11-09T16:49:11.266081083Z main ERROR appender Console has no parameter that matches element Policies
+нояб. 09, 2025 7:49:15 PM com.sun.jna.Native loadNativeDispatchLibrary
+WARNING: JNA Warning: IOException removing temporary files
+java.io.IOException: JNA temporary directory '/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64' is not writable
+	at com.sun.jna.Native.getTempDir(Native.java:1356)
+	at com.sun.jna.Native.removeTemporaryFiles(Native.java:1363)
+	at com.sun.jna.Native.loadNativeDispatchLibrary(Native.java:942)
+	at com.sun.jna.Native.<clinit>(Native.java:221)
+	at com.sun.jna.platform.linux.Udev.<clinit>(Udev.java:37)
+	at oshi.software.os.linux.LinuxOperatingSystem.<clinit>(LinuxOperatingSystem.java:86)
+	at oshi.hardware.platform.linux.LinuxCentralProcessor.initProcessorCounts(LinuxCentralProcessor.java:174)
+	at oshi.hardware.common.AbstractCentralProcessor.<init>(AbstractCentralProcessor.java:68)
+	at oshi.hardware.platform.linux.LinuxCentralProcessor.<init>(LinuxCentralProcessor.java:59)
+	at oshi.hardware.platform.linux.LinuxHardwareAbstractionLayer.createProcessor(LinuxHardwareAbstractionLayer.java:43)
+	at oshi.util.Memoizer$1.get(Memoizer.java:61)
+	at oshi.hardware.common.AbstractHardwareAbstractionLayer.getProcessor(AbstractHardwareAbstractionLayer.java:48)
+	at ae.c(SourceFile:79)
+	at ae.a(SourceFile:87)
+	at ae.a(SourceFile:79)
+	at ae.e(SourceFile:56)
+	at ae.a(SourceFile:87)
+	at ae.<init>(SourceFile:56)
+	at p.<init>(SourceFile:35)
+	at p.g(SourceFile:234)
+	at net.minecraft.client.main.Main.main(SourceFile:136)
+
+[19:49:15] [main/WARN]: Did not find udev library in operating system. Some features may not work.
+[19:49:16] [main/WARN]: File not found or not readable: /proc/stat
+[19:49:17] [Datafixer Bootstrap/INFO]: 269 Datafixer optimizations took 2471 milliseconds
+[19:49:36] [Render thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[19:49:36] [Render thread/INFO]: Setting user: pupok
+Registered forkAndExec
+[LWJGL] Failed to load a library. Possible solutions:
+	a) Add the directory that contains the shared library to -Djava.library.path or -Dorg.lwjgl.librarypath.
+	b) Add the JAR that contains the shared library to the classpath.
+[LWJGL] Enable debug mode with -Dorg.lwjgl.util.Debug=true for better diagnostics.
+[LWJGL] Enable the SharedLibraryLoader debug mode with -Dorg.lwjgl.util.DebugLoader=true for better diagnostics.
+[19:49:37] [Render thread/INFO]: Backend library: LWJGL version 3.3.3-snapshot
+[19:49:37] [Render thread/WARN]: Detected unexpected shutdown during last game startup: resetting fullscreen mode
+OSMDroid: Loading Vulkan regularly...
+OSMDroid: Loaded Vulkan, ptr=0x80b1ff67e8cab6ef
+EGLBridge: Binding to OpenGL ES
+[19:49:38] [Render thread/INFO]: Using optional rendering extensions: 
+[19:49:39] [Download-2/ERROR]: Failed to fetch user properties
+com.mojang.authlib.exceptions.InvalidCredentialsException: Status: 401
+	at com.mojang.authlib.exceptions.MinecraftClientHttpException.toAuthenticationException(MinecraftClientHttpException.java:59) ~[authlib-6.0.58.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:150) ~[authlib-6.0.58.jar:?]
+	at fue.bP(SourceFile:463) ~[1.21.8.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: com.mojang.authlib.exceptions.MinecraftClientHttpException: Status: 401
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103) ~[authlib-6.0.58.jar:?]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56) ~[authlib-6.0.58.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilUserApiService.fetchProperties(YggdrasilUserApiService.java:121) ~[authlib-6.0.58.jar:?]
+	... 5 more
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+Thread[#1,Render thread,5,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+[19:49:40] [Render thread/INFO]: Reloading ResourceManager: vanilla
+[19:49:41] [Worker-Main-2/INFO]: Found unifont_all_no_pua-16.0.03.hex, loading
+[19:49:41] [Worker-Main-3/INFO]: Found unifont_pua-16.0.03.hex, loading
+Thread[#1,Render thread,10,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+[19:49:41] [Render thread/ERROR]: Unreported exception thrown!
+java.lang.IllegalStateException: Can't map buffer, opengl error 0
+	at fly$b.a(SourceFile:52) ~[1.21.8.jar:?]
+	at fmb.mapBuffer(SourceFile:308) ~[1.21.8.jar:?]
+	at gcg.i(SourceFile:542) ~[1.21.8.jar:?]
+	at gcg.c(SourceFile:217) ~[1.21.8.jar:?]
+	at gcg.a(SourceFile:170) ~[1.21.8.jar:?]
+	at gxb.a(SourceFile:587) ~[1.21.8.jar:?]
+	at fue.c(SourceFile:1361) ~[1.21.8.jar:?]
+	at fue.f(SourceFile:947) [1.21.8.jar:?]
+	at net.minecraft.client.main.Main.main(SourceFile:265) [1.21.8.jar:?]
+[19:49:44] [Worker-Main-2/INFO]: Found unifont_jp_patch-16.0.03.hex, loading
+[19:49:45] [Download-2/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[19:49:45] [Download-2/ERROR]: Failed to fetch Realms feature flags
+fqx: Realms authentication error with message 'java.lang.RuntimeException: Failed to parse into SignedJWT: 0'
+	at foq.a(SourceFile:538) ~[1.21.8.jar:?]
+	at foq.o(SourceFile:191) ~[1.21.8.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.base/java.lang.Thread.run(Unknown Source) [?:?]
+Thread[#1,Render thread,10,main]: No context is current or a function that is not available in the current context was called. Are you running essential and/or <1.13?
+---- Minecraft Crash Report ----
+// Shall we play a game?
+
+Time: 2025-11-09 19:49:46
+Description: Unexpected error
+
+java.lang.IllegalStateException: Can't map buffer, opengl error 0
+	at fly$b.a(SourceFile:52)
+	at fmb.mapBuffer(SourceFile:308)
+	at gcg.i(SourceFile:542)
+	at gcg.c(SourceFile:217)
+	at gcg.a(SourceFile:170)
+	at gxb.a(SourceFile:587)
+	at fue.c(SourceFile:1361)
+	at fue.f(SourceFile:947)
+	at net.minecraft.client.main.Main.main(SourceFile:265)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at fly$b.a(SourceFile:52)
+	at fmb.mapBuffer(SourceFile:308)
+	at gcg.i(SourceFile:542)
+	at gcg.c(SourceFile:217)
+	at gcg.a(SourceFile:170)
+
+-- Uptime --
+Details:
+	JVM uptime: 39.652s
+	Wall uptime: 10.349s
+	High-res time: 8.575s
+	Client ticks: 10 ticks / 0.500s
+Stacktrace:
+	at fue.d(SourceFile:2411)
+	at fue.c(SourceFile:1016)
+	at fue.f(SourceFile:971)
+	at net.minecraft.client.main.Main.main(SourceFile:265)
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: No
+	Packs: vanilla
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.8
+	Minecraft Version ID: 1.21.8
+	Operating System: Linux (aarch64) version Android-13
+	Java Version: 21.0.1-internal, N/A
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Oracle Corporation
+	Memory: 1028784512 bytes (981 MiB) / 1199570944 bytes (1144 MiB) up to 1199570944 bytes (1144 MiB)
+	CPUs: 8
+	Processor Vendor: ARM
+	Processor Name: 
+	Identifier: 0x41 Family 8 Model 0xd0a Stepping r2p0
+	Microarchitecture: unknown
+	Frequency (GHz): -0.00
+	Number of physical packages: 2
+	Number of physical CPUs: 8
+	Number of logical CPUs: 8
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 4713.84
+	Virtual memory used (MiB): 4805.51
+	Swap memory total (MiB): 2828.30
+	Swap memory used (MiB): 1628.22
+	Space in storage for jna.tmpdir (MiB): available: 88889.13, total: 115467.00
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): available: 88889.13, total: 115467.00
+	Space in storage for io.netty.native.workdir (MiB): available: 88889.13, total: 115467.00
+	Space in storage for java.io.tmpdir (MiB): available: 88889.13, total: 115467.00
+	Space in storage for workdir (MiB): available: 88889.13, total: 115467.00
+	JVM Flags: 4 total; -Xms1144M -Xmx1144M -XX:ActiveProcessorCount=8 -Xbootclasspath/a:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-agent.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-shared-1.19.1-SNAPSHOT.jar:/storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/caciocavallo17/cacio-tta-1.19.1-SNAPSHOT.jar
+	Launched Version: 1.21.8
+	Launcher name: ${launcher_name}
+	Backend library: LWJGL version 3.3.3-snapshot
+	Backend API: Mali-G57 GL version 2.1 gl4es wrapper 1.1.5, PojavLauncherTeam & ptitSeb
+	Window size: 1612x720
+	GFLW Platform: x11
+	Render Extensions: 
+	GL debug messages: <debugging unavailable>
+	Is Modded: Probably not. Client jar signature and brand is untouched
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fast
+	Render Distance: 4/4 chunks
+	Resource Packs: vanilla
+	Current Language: ru_ru
+	Locale: ru
+	System encoding: UTF-8
+	File encoding: UTF-8
+	CPU: 8x 
+#@!@# Game crashed! Crash report saved to: #@!@# /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/versions/1.21.8/crash-reports/crash-2025-11-09_19.49.46-client.txt
