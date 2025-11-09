@@ -1,0 +1,82 @@
+=============== Zalith Launcher ===============
+- Version Name : 1.4.1.0
+- Version Code : 141000
+- Build Type : release
+
+[19:49:05] (INFO) <Renderers> Renderer loaded: GL4ES (opengles2 - 8b52d82d-8f6d-4d3a-a767-dc93f8b72fc7)
+[19:49:05] (INFO) <Renderers> Renderer loaded: Vulkan Zink (vulkan_zink - 0fa435e2-46df-45c9-906c-b29606aaef00)
+[19:49:05] (INFO) <Renderers> Renderer loaded: VirGLRenderer (gallium_virgl - a3ccc1fe-de3f-4a81-8c45-2485181b63b3)
+[19:49:05] (INFO) <Renderers> Renderer loaded: Freedreno (Adreno) (gallium_freedreno - 1ad7249f-5784-4f00-bc72-174b3578ee46)
+[19:49:05] (INFO) <Renderers> Renderer loaded: Panfrost (Mali) (gallium_panfrost - 9b2808c4-11af-4c72-a9c6-94c940396475)
+[19:49:05] (INFO) <RdrDebug> __P_renderer=opengles2
+[19:49:05] (INFO) <AccountsManager> Reloaded 1 accounts
+[19:49:05] (WARN) <Renderers> Incompatible renderer opengles2 will be replaced with 8b52d82d-8f6d-4d3a-a767-dc93f8b72fc7 (GL4ES)
+[19:49:05] (VERBOSE) <jrelog> Log starts here
+[19:49:05] (INFO) <jrelog-logcat> Logcat thread started
+[19:49:05] (INFO) <jrelog-logcat> Clearing logcat
+[19:49:05] (INFO) <MemStat> Free RAM: 1370 Addressable: -1
+[19:49:05] (INFO) <jrelog-logcat> Starting logcat
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3-natives-windows-x86.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-linux.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows-arm64.jar
+[19:49:05] (DEBUG) <ZalithLauncher> Ignored non-exists file: /storage/emulated/0/Android/data/com.movtery.zalithlauncher/files/.minecraft/libraries/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3-natives-windows-x86.jar
+[19:49:05] (INFO) <FFmpegPlugin> Failed to discover plugin
+android.content.pm.PackageManager$NameNotFoundException: net.kdt.pojavlaunch.ffmpeg
+	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:264)
+	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:224)
+	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:218)
+	at net.kdt.pojavlaunch.plugins.FFmpegPlugin.discover(FFmpegPlugin.java:18)
+	at com.movtery.zalithlauncher.launch.LaunchGame$Companion.launch(LaunchGame.kt:244)
+	at com.movtery.zalithlauncher.launch.LaunchGame$Companion.runGame(LaunchGame.kt:160)
+	at com.movtery.zalithlauncher.launch.LaunchGame.runGame(Unknown Source:2)
+	at net.kdt.pojavlaunch.MainActivity.lambda$initLayout$4$net-kdt-pojavlaunch-MainActivity(MainActivity.java:221)
+	at net.kdt.pojavlaunch.MainActivity$$ExternalSyntheticLambda11.isReady(Unknown Source:4)
+	at net.kdt.pojavlaunch.MinecraftGLSurface.lambda$realStart$0$net-kdt-pojavlaunch-MinecraftGLSurface(MinecraftGLSurface.java:399)
+	at net.kdt.pojavlaunch.MinecraftGLSurface$$ExternalSyntheticLambda0.run(Unknown Source:2)
+	at java.lang.Thread.run(Thread.java:1119)
+
+[19:49:05] (INFO) <MiltiRTUitls> Dest exists? true
+[19:49:06] (DEBUG) <DynamicLoader> Base LD_LIBRARY_PATH: /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/jli:/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib:/system/lib64:/vendor/lib64:/vendor/lib64/hw:/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+[19:49:06] (DEBUG) <DynamicLoader> Internal LD_LIBRARY_PATH: /data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/server:/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib/jli:/data/user/0/com.movtery.zalithlauncher/runtimes/Internal-21/lib:/system/lib64:/vendor/lib64:/vendor/lib64/hw:/data/app/~~73puRU3ZEdebYjk9L7kJBA==/com.movtery.zalithlauncher-2q9ifKNUJpNy8AD4YHu5GA==/lib/arm64
+[19:49:06] (WARN) <DynamicLoader> Failed to load with no path, trying with full path
+[19:49:37] (WARN) <MCOptions> Invalid line format: so
+[19:49:37] (WARN) <MCOptions> Invalid line format: na
+[19:49:37] (WARN) <MCOptions> Invalid line format: na
+[19:49:37] (WARN) <MCOptions> Invalid line format: mouseWhe
+[19:49:37] (WARN) <MCOptions> Invalid line format: keyboard.7
